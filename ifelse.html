@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bal yoxlanis</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #e0eafc, #cfdef3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        #bal {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0066cc;
+            background-color: #fff;
+            padding: 15px 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Bal yoxlanis</h1>
+    <h2 id="bal"></h2>
+
+    <script>
+        let netice = document.getElementById('bal');
+        let bal = prompt('Imtahandan aldiginiz balı qeyd edin');
+
+        bal = Number(bal);
+
+        if (isNaN(bal) || bal < 0 || bal > 100) {
+            netice.innerHTML = 'Düzgün bal daxil edin (0 - 100 arası)';
+        } else if (bal > 90) {
+            netice.innerHTML = '5 ilə keçdiniz';
+        } else if (bal > 75) {
+            netice.innerHTML = '4 ilə keçdiniz';
+        } else if (bal > 50) {
+            netice.innerHTML = '3 alaraq ikinci bir şansı qazandınız';
+        } else if (bal > 25) {
+            netice.innerHTML = '2 aldın, get işivi işlә';
+        } else {
+            netice.innerHTML = 'Məktəbə bir də gəldiyivi görmüyək';
+        }
+    </script>
+</body>
+
+</html>
